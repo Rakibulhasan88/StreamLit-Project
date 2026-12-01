@@ -17,8 +17,24 @@ st.write("Your age is: ",age)
 
 pressed = st.button("Enter to confirm",type="primary")
 
+selectd = st.selectbox("Choose your profession",
+            ("Student", "Employee","Businessman"),
+            index=None,
+            accept_new_options=True
+            )
+
+print(type(selectd))
+
+st.write("You selected ", selectd)
+
+
+
+
+
 if pressed :
     st.write(f"Your name is{name} and your age is {age}")
+    
+
 
 
 
